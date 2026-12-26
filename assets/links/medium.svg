@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="126" height="40" viewBox="0 0 126 40" role="img" aria-labelledby="t">
+<title id="t">Medium</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<defs><linearGradient id="g"><stop stop-color="#33285a"/><stop offset="1" stop-color="#43274f"/></linearGradient></defs>
+<rect x="1" y="1" width="124" height="38" rx="19" fill="url(#g)" stroke="#c3a6f0" stroke-opacity=".5"/>
+<g fill="#c3a6f0"><circle cx="24" cy="20" r="5.2"/><ellipse cx="32.300" cy="20" rx="2.500" ry="4.900"/><ellipse cx="36.700" cy="20" rx="1" ry="4.400"/></g>
+<text x="46" y="25" font-size="14.5" font-weight="600" fill="#ffffff">Medium</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="40" viewBox="0 0 136 40" role="img" aria-labelledby="t">
+<title id="t">Portfolio</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<defs><linearGradient id="g"><stop stop-color="#1d3344"/><stop offset="1" stop-color="#2b2f5a"/></linearGradient></defs>
+<rect x="1" y="1" width="134" height="38" rx="19" fill="url(#g)" stroke="#6fcbd6" stroke-opacity=".5"/>
+<g fill="none" stroke="#6fcbd6" stroke-width="1.6"><circle cx="28" cy="20" r="8"/><ellipse cx="28" cy="20" rx="3.6" ry="8"/><path d="M20 20h16"/></g>
+<text x="46" y="25" font-size="14.5" font-weight="600" fill="#ffffff">Portfolio</text>
+</svg>
